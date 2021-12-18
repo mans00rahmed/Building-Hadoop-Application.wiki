@@ -159,6 +159,7 @@ java.lang.InterruptedException
 		Bytes Written=56
 
 `[cloudera@quickstart ~]$ hdfs dfs -ls /out1`
+
 Found 2 items
 -rw-r--r--   1 cloudera supergroup          0 2021-12-17 19:53 /out1/_SUCCESS
 -rw-r--r--   1 cloudera supergroup         56 2021-12-17 19:53 /out1/part-r-00000
