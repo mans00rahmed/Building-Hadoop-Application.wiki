@@ -3,11 +3,17 @@
 `[cloudera@quickstart ~]$ hdfs dfs -ls /`
 
 Found 6 items
+
 drwxrwxrwx   - hdfs  supergroup          0 2017-10-23 09:15 /benchmarks
+
 drwxr-xr-x   - hbase supergroup          0 2021-12-17 13:27 /hbase
+
 drwxr-xr-x   - solr  solr                0 2017-10-23 09:18 /solr
+
 drwxrwxrwt   - hdfs  supergroup          0 2021-12-17 13:28 /tmp
+
 drwxr-xr-x   - hdfs  supergroup          0 2017-10-23 09:17 /user
+
 drwxr-xr-x   - hdfs  supergroup          0 2017-10-23 09:17 /var
 
 `[cloudera@quickstart ~]$ ls`
@@ -32,10 +38,16 @@ ETC^Z
 `[cloudera@quickstart ~]$ cat /home/cloudera/Processfile1.txt `
 
 Mansoor
+
+
 Ahmed
+
 Cloudera
+
 Assignment
+
 Cloud
+
 CNC
 
 `[cloudera@quickstart ~]$ hdfs dfs -ls /`
@@ -55,10 +67,15 @@ drwxr-xr-x   - hdfs  supergroup          0 2017-10-23 09:17 /var
 `[cloudera@quickstart ~]$ hdfs dfs -cat /inputfolder1/Processfile1.txt`
 
 Mansoor
+
 Ahmed
+
 Cloudera
+
 Assignment
+
 Cloud
+
 CNC
 
 `[cloudera@quickstart ~]$ hadoop jar /home/cloudera/WordCount.jar WordCount /inputfolder1/Processfile1.txt /out1`
@@ -149,9 +166,13 @@ Found 2 items
 `[cloudera@quickstart ~]$ hdfs dfs -cat /out1/part-r-00000`
 
 Ahmed	1
-Assignment	1
-CNC	1
-Cloud	1
-Cloudera	1
-Mansoor	1
 
+Assignment	1
+
+CNC	1
+
+Cloud	1
+
+Cloudera	1
+
+Mansoor	1
